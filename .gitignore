@@ -1,0 +1,31 @@
+﻿# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+credentials*
+*credentials*
+secrets*
+*.pem
+*.key
+*.p12
+
+# Generated artifacts
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+artifacts/
+outputs/
+models/
+*.joblib
+*.pkl
